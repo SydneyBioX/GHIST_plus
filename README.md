@@ -214,6 +214,7 @@ Main outputs:
 - `*_pred_expr_scaled.npz`
 
 Reconstructed expression is the primary GHIST+ output. Cell-type-head files are auxiliary, and final annotations are obtained from predicted expression using scClassify.
+PancreasADC3, Breast5k and Lung5k all use the released PanCancer checkpoint with `configs/config_pancancer.json`; only the test-slide file paths (`data_sources_test`, `slide_idx` 14) change between them.
 
 ## Repository Layout
 
