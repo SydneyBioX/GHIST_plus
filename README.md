@@ -10,7 +10,7 @@ histology.
 
 - **New users:** start with [tutorial.ipynb](tutorial.ipynb).
 - **Reproduce Figures 2–5:** follow the [figure instructions](#reproduce-figures-25).
-- **Run released-checkpoint inference:** additionally reconstruct the four
+- **Run released-checkpoint inference:** additionally reconstruct the five
   checkpoints once.
 - **Train a model:** install the environment, configure your data, then run
   `train.py`.
@@ -94,6 +94,7 @@ The released checkpoints are available in the public
 | --- | --- |
 | Breast single-slide | [`ghist_plus_breast_single_checkpoint.pth`](https://huggingface.co/datasets/SydneyBioX/GHIST-Plus-bundle/blob/main/GHIST_plus/models/breast_single/ghist_plus_breast_single_checkpoint.pth) |
 | Breast multi-slide | [`ghist_plus_breast_multi_checkpoint.pth`](https://huggingface.co/datasets/SydneyBioX/GHIST-Plus-bundle/blob/main/GHIST_plus/models/breast_multi/ghist_plus_breast_multi_checkpoint.pth) |
+| Lung multi-slide | [`ghist_plus_lung_multi_checkpoint.pth`](https://huggingface.co/datasets/SydneyBioX/GHIST-Plus-bundle/blob/main/GHIST_plus/models/lung_multi/ghist_plus_lung_multi_checkpoint.pth) |
 | Gene imputation | [`ghist_plus_gene_imputation_checkpoint.pth`](https://huggingface.co/datasets/SydneyBioX/GHIST-Plus-bundle/blob/main/GHIST_plus/models/imputation/ghist_plus_gene_imputation_checkpoint.pth) |
 | PanCancer | [`ghist_plus_pancancer_checkpoint.pth`](https://huggingface.co/datasets/SydneyBioX/GHIST-Plus-bundle/blob/main/GHIST_plus/models/pancancer/ghist_plus_pancancer_checkpoint.pth) |
 
@@ -111,7 +112,7 @@ Before using them:
 3. Run the reconstruction command below once using the downloaded file.
 
 <details>
-<summary>Reconstruct the four released checkpoints</summary>
+<summary>Reconstruct the five released checkpoints</summary>
 
 ```bash
 python - "$GHIST_BUNDLE_ROOT" /path/to/pytorch_model.bin <<'PY'
@@ -150,8 +151,8 @@ PY
 
 </details>
 
-This modifies only the four downloaded checkpoint copies and keeps their
-filenames unchanged. Allow approximately 15 GB of additional free disk space
+This modifies only the five downloaded checkpoint copies and keeps their
+filenames unchanged. Allow approximately 18 GB of additional free disk space
 for reconstruction. UNI2-H remains subject to its upstream terms.
 
 ## Data Setup
